@@ -1,0 +1,15 @@
+nav:
+  - 首頁: index.md
+  - 研討會:
+      - WebConf Taiwan 2026:
+          - 總覽: conferences/webconf-2026/README.md
+          - AI Coding 與 Agent 開發: conferences/webconf-2026/ai-coding.md
+          - Multi-Agent 與分工協作: conferences/webconf-2026/multi-agent.md
+          - 觀測、評估與測試: conferences/webconf-2026/observability-eval.md
+          - 檢索、知識與資料: conferences/webconf-2026/rag-search.md
+          - 安全、身分與治理: conferences/webconf-2026/security.md
+          - AI 導入與組織轉型: conferences/webconf-2026/ai-adoption.md
+          - AI 產品與判斷: conferences/webconf-2026/product-ai.md
+          - 其他場次: conferences/webconf-2026/others.md
+  - 人物學習筆記:
+      - poteto: people/poteto
