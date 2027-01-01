@@ -1,0 +1,45 @@
+site_name: learning-notes
+site_description: 學習筆記：研討會、技術主題與閱讀整理
+site_url: https://hellojiework.github.io/learning-notes/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: zh-TW
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: 切換為深色模式
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: 切換為淺色模式
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search:
+      lang: zh
+      separator: '[\s\u200b\u3000\-、。，．？！；]+'
+      jieba_dict: dicts/dict.txt.big
+
+nav:
+  - 首頁: index.md
+  - 研討會:
+      - WebConf Taiwan 2026:
+          - 總覽: conferences/webconf-2026/README.md
+          - AI Coding 與 Agent 開發: conferences/webconf-2026/ai-coding.md
+          - Multi-Agent 與分工協作: conferences/webconf-2026/multi-agent.md
+          - 觀測、評估與測試: conferences/webconf-2026/observability-eval.md
+          - 檢索、知識與資料: conferences/webconf-2026/rag-search.md
+          - 安全、身分與治理: conferences/webconf-2026/security.md
+          - AI 導入與組織轉型: conferences/webconf-2026/ai-adoption.md
+          - AI 產品與判斷: conferences/webconf-2026/product-ai.md
+          - 其他場次: conferences/webconf-2026/others.md
+
+copyright: 本文為個人學習整理，內容依官方議程、公開共筆與講者公開簡報摘要；簡報與共筆版權屬原作者與社群，詳見各連結。
