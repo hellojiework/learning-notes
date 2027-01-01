@@ -7,8 +7,8 @@
 - 地點：台北南港瓶蓋工廠
 - 主題：「湧現 Codex Emergence」
 - 場次：共 48 場，含開幕和閉幕
-- 官方議程：https://webconf.tw/agenda
-- 共筆總表：https://hackmd.io/@webconf/S1trYGikXx
+- 官方議程：[官方議程](https://webconf.tw/agenda)
+- 共筆總表：[共筆總表](https://hackmd.io/@webconf/S1trYGikXx)
 
 ## 整體趨勢
 
@@ -76,7 +76,7 @@
 ## 出處與授權說明
 
 - 講題、講者、場次、時段、場地與簡報連結，以官方議程資料為準；講者顯示名稱對照 [官方議程頁](https://webconf.tw/agenda)。
-- 共筆總表：[https://hackmd.io/@webconf/S1trYGikXx](https://hackmd.io/@webconf/S1trYGikXx)。各場共筆連結格式為 `https://hackmd.io/<id>`。
+- 共筆總表：[共筆總表](https://hackmd.io/@webconf/S1trYGikXx)。各場共筆連結格式為 `https://hackmd.io/<id>`。
 - 簡報連結取自官方議程資料的簡報欄位；未填者記為「未公開」。
 - 本整理只摘要公開議程、公開共筆與講者公開簡報，不轉載簡報全文或截圖。
 - 簡報與共筆的著作權屬原作者與社群。

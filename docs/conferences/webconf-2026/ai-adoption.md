@@ -12,7 +12,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/tG5fFJCmQM-iFSXBmqDfTQ
+共筆：[共筆](https://hackmd.io/tG5fFJCmQM-iFSXBmqDfTQ)
 
 ## 當百年蘇格蘭裙遇上 AI：產品思維如何成為傳統與創新的橋樑
 
@@ -22,9 +22,9 @@
 - 內容包含把手寫紙本轉成可搜尋的數位資料，以及在 AI 處理極限與現場動線之間取得平衡。
 - 並討論如何降低第一線阻力、建立信任，讓傳統流程接上數位系統。
 
-簡報：https://drive.google.com/file/d/164lfbxW9VVEtHaubxca5IASsD3Qbm_rK/view?usp=sharing
+簡報：[簡報連結](https://drive.google.com/file/d/164lfbxW9VVEtHaubxca5IASsD3Qbm_rK/view?usp=sharing)
 
-共筆：https://hackmd.io/bHfoE9ERQlGK490X5_k6mQ
+共筆：[共筆](https://hackmd.io/bHfoE9ERQlGK490X5_k6mQ)
 
 ## 第二次創業：兩個人的 AI Native Company
 
@@ -36,7 +36,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/luBc62ojR5mHK3BQhKV-3g
+共筆：[共筆](https://hackmd.io/luBc62ojR5mHK3BQhKV-3g)
 
 ## [對談] 產品變革者：AI 時代下的產品新秩序（上半場）
 
@@ -48,7 +48,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/IeDuAm9bSwar7liE4M_2yw
+共筆：[共筆](https://hackmd.io/IeDuAm9bSwar7liE4M_2yw)
 
 ## 我們都變快了，然後呢? ——Agent 導入後，組織怎麼接得住
 
@@ -60,7 +60,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/SmvPhYWbSU6La0jTV1qz0A
+共筆：[共筆](https://hackmd.io/SmvPhYWbSU6La0jTV1qz0A)
 
 ## [對談] 產品變革者：AI 時代下的產品新秩序（下半場）
 
@@ -72,7 +72,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/7ajZoP2jTQSemqs0wRr7iw
+共筆：[共筆](https://hackmd.io/7ajZoP2jTQSemqs0wRr7iw)
 
 ## 從會 Build 的個人，到會 Build 的組織
 
@@ -84,7 +84,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/_ks4VenpTdCc2Wy8nVUgig
+共筆：[共筆](https://hackmd.io/_ks4VenpTdCc2Wy8nVUgig)
 
 ## 以人為本的 AI 轉型
 
@@ -94,9 +94,9 @@
 - 分享導入轉型與轉型後優化兩個階段的挑戰：如何開始、如何收斂，以及如何系統化實踐。
 - 後半討論成效衡量、常見反模式，以及如何讓人與 AI 的分工能持續調整。
 
-簡報：https://slides.com/jalex-chang/human-reinforced-ai-transformation
+簡報：[簡報連結](https://slides.com/jalex-chang/human-reinforced-ai-transformation)
 
-共筆：https://hackmd.io/3jEtQIj-Q6C_rkKJrO-y3A
+共筆：[共筆](https://hackmd.io/3jEtQIj-Q6C_rkKJrO-y3A)
 
 ## 從敏捷開發的角度談 AI Agent 的治理
 
@@ -106,6 +106,6 @@
 - 以有明確目的、可驗證成果的小步工作作為治理單位，討論價值切片、授權邊界與回饋。
 - 並說明平台工程如何提供支援，讓速度轉成團隊可持續的交付能力。
 
-簡報：https://onedrive.live.com/?id=%2Fpersonal%2F68b24674607c69d9%2FDocuments%2F1212%20webconf%202026&listurl=%2Fpersonal%2F68b24674607c69d9%2FDocuments&ithint=folder&e=ghxaI7&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy82OGIyNDY3NDYwN2M2OWQ5L0lnRFpPYnVYcnZPMlRKc0s2MExSdHU0ZEFSSHlBNTZlelV2c2tLOEF6bERCQUFnP2U9Z2h4YUk3&ga=1
+簡報：[簡報連結](https://onedrive.live.com/?id=%2Fpersonal%2F68b24674607c69d9%2FDocuments%2F1212%20webconf%202026&listurl=%2Fpersonal%2F68b24674607c69d9%2FDocuments&ithint=folder&e=ghxaI7&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy82OGIyNDY3NDYwN2M2OWQ5L0lnRFpPYnVYcnZPMlRKc0s2MExSdHU0ZEFSSHlBNTZlelV2c2tLOEF6bERCQUFnP2U9Z2h4YUk3&ga=1)
 
-共筆：https://hackmd.io/8lUr2IgwRROtultNpn2icQ
+共筆：[共筆](https://hackmd.io/8lUr2IgwRROtultNpn2icQ)

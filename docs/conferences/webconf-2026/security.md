@@ -12,7 +12,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/4A4Q08EPTRypmGkClH8-MA
+共筆：[共筆](https://hackmd.io/4A4Q08EPTRypmGkClH8-MA)
 
 ## 兩年長出近 500 個 AI 專案，我們如何守住身分、品質與資安
 
@@ -22,9 +22,9 @@
 - 各專案各自做認證、長期金鑰外流，以及 Agent 數量超過人員之後，靠提醒自律已難以守住。
 - 分享以可撤銷身分、能力接入邊界，以及程式審查把關這三條規則，處理身分、品質與資安。
 
-簡報：https://speakerdeck.com/appleboy/liang-nian-chang-chu-jin-500-ge-ai-zhuan-an
+簡報：[簡報連結](https://speakerdeck.com/appleboy/liang-nian-chang-chu-jin-500-ge-ai-zhuan-an)
 
-共筆：https://hackmd.io/IZJBVIMuSY-icl-jt-nYMA
+共筆：[共筆](https://hackmd.io/IZJBVIMuSY-icl-jt-nYMA)
 
 ## 資料？指令？ Agent 傻傻分不清楚
 
@@ -34,9 +34,9 @@
 - 若惡意文字被寫進 Agent 會讀到的內容，它可能外送機密或執行非預期操作。
 - 議程主張不要只要求模型自己分辨惡意提示，而要把連線對象、寄送對象與下一步動作放到模型外，用程式判斷。
 
-簡報：https://drive.google.com/file/d/1oilar47h-LlY5BuVKOtaRd9KcWxiSuGj/view?usp=sharing
+簡報：[簡報連結](https://drive.google.com/file/d/1oilar47h-LlY5BuVKOtaRd9KcWxiSuGj/view?usp=sharing)
 
-共筆：https://hackmd.io/tYMG11V4RFWftoH8LLtuEA
+共筆：[共筆](https://hackmd.io/tYMG11V4RFWftoH8LLtuEA)
 
 ## 讓 AI Agent 上線之前：企業AI 代理平台的設計與取捨
 
@@ -48,4 +48,4 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/ioolPZh6RkCMYsQgsOssKg
+共筆：[共筆](https://hackmd.io/ioolPZh6RkCMYsQgsOssKg)

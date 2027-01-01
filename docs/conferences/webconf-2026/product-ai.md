@@ -12,7 +12,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/tF997nD3QImT1MelsRcD7Q
+共筆：[共筆](https://hackmd.io/tF997nD3QImT1MelsRcD7Q)
 
 ## 秒站，就是你的即站力！
 
@@ -24,7 +24,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/sE8d5SGtQVq9zeYnwdF2hA
+共筆：[共筆](https://hackmd.io/sE8d5SGtQVq9zeYnwdF2hA)
 
 ## 先後，決定一切  Sequence Is the Whole Game
 
@@ -34,9 +34,9 @@
 - 分享三個順序：先問題後解法、先判斷後參照、先經過摩擦再求熟練。
 - 並說明如何把「先問這會怎麼失敗」寫進自己的 AI 設定，把判斷放回前面。
 
-簡報：https://www.facebook.com/share/p/1AMWdHBGu2/
+簡報：[簡報連結](https://www.facebook.com/share/p/1AMWdHBGu2/)
 
-共筆：https://hackmd.io/mkjn1KzOQgGuii6f4MRfiQ
+共筆：[共筆](https://hackmd.io/mkjn1KzOQgGuii6f4MRfiQ)
 
 ## AI 時代的拓荒筆記 - 當事實不再稀缺，我們如何建立共識?
 
@@ -48,7 +48,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/33y8hKpNRUGGfMuUmtJm_w
+共筆：[共筆](https://hackmd.io/33y8hKpNRUGGfMuUmtJm_w)
 
 ## 當 Agent 成為另一個 User：AI 時代的產品架構重構
 
@@ -58,9 +58,9 @@
 - 討論產品是否需要自有 Agent、哪些能力要提供給外部 Agent、既有 API 是否適合直接當工具，以及 UI 不再是唯一入口時的產品邊界。
 - 並延伸到能力優先、對外介面、身分、權限與稽核等工程議題。
 
-簡報：https://github.com/iangithub/my-share-asset/blob/main/%E7%95%B6%20Agent%20%E6%88%90%E7%82%BA%E5%8F%A6%E4%B8%80%E5%80%8B%20User%EF%BC%9AAI%20%E6%99%82%E4%BB%A3%E7%9A%84%E7%94%A2%E5%93%81%E6%9E%B6%E6%A7%8B%E9%87%8D%E6%A7%8B.pdf
+簡報：[簡報連結](https://github.com/iangithub/my-share-asset/blob/main/%E7%95%B6%20Agent%20%E6%88%90%E7%82%BA%E5%8F%A6%E4%B8%80%E5%80%8B%20User%EF%BC%9AAI%20%E6%99%82%E4%BB%A3%E7%9A%84%E7%94%A2%E5%93%81%E6%9E%B6%E6%A7%8B%E9%87%8D%E6%A7%8B.pdf)
 
-共筆：https://hackmd.io/NJCAo3wXR_WV4BpI_3BY1w
+共筆：[共筆](https://hackmd.io/NJCAo3wXR_WV4BpI_3BY1w)
 
 ## 與 Agent 打造 Day1 就有用戶的產品
 
@@ -72,7 +72,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/4n0-y_w8RtK-HKgXT2RWdg
+共筆：[共筆](https://hackmd.io/4n0-y_w8RtK-HKgXT2RWdg)
 
 ## Product Building in the Age of AI
 
@@ -84,7 +84,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/hioMhiexSgeyboA0K8cKBg
+共筆：[共筆](https://hackmd.io/hioMhiexSgeyboA0K8cKBg)
 
 ## AI 一直變，產品怎麼做? 從企業需求到產品打磨的創業實戰
 
@@ -96,4 +96,4 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/tLGtN2dIQlyZVIlnJ8DkBw
+共筆：[共筆](https://hackmd.io/tLGtN2dIQlyZVIlnJ8DkBw)
