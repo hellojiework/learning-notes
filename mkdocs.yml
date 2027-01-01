@@ -25,9 +25,6 @@ theme:
 markdown_extensions:
   - pymdownx.magiclink
 
-hooks:
-  - hooks/autolink.py
-
 plugins:
   - search:
       lang: zh

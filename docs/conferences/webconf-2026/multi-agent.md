@@ -10,9 +10,9 @@
 - 內容從單一 Agent 走到可落地的 Multi-Agent 系統。
 - 並說明如何用統一流量控管、身分驗證與防護規則，讓系統可監控、可管理。
 
-簡報：https://speakerdeck.com/rich0423/webconf2026-kigyou-ai-agent-keitou-sekkei-atae-anzen
+簡報：[簡報連結](https://speakerdeck.com/rich0423/webconf2026-kigyou-ai-agent-keitou-sekkei-atae-anzen)
 
-共筆：https://hackmd.io/lAbsDE9NTPuQqOcbirG-Hw
+共筆：[共筆](https://hackmd.io/lAbsDE9NTPuQqOcbirG-Hw)
 
 ## 一個 AI 不夠，那就再來幾個：Subagent 的分工與協作
 
@@ -24,7 +24,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/W1xDaGM6SiOI2cbUkdJTlQ
+共筆：[共筆](https://hackmd.io/W1xDaGM6SiOI2cbUkdJTlQ)
 
 ## 一人團隊的萬人軍隊
 
@@ -36,4 +36,4 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/xiTKoIVrRi-tRYViZxHTqA
+共筆：[共筆](https://hackmd.io/xiTKoIVrRi-tRYViZxHTqA)

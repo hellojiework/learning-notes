@@ -12,7 +12,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/Js11jPnoQtulrTjIvL4NNQ
+共筆：[共筆](https://hackmd.io/Js11jPnoQtulrTjIvL4NNQ)
 
 ## Web a11y: For Humans, and Now AI
 
@@ -22,9 +22,9 @@
 - 議程說明如何以有規範的方式，同時服務人類與 AI。
 - 聽眾可帶走無障礙規範的重要性，以及如何放進前端開發流程。
 
-簡報：https://ok7sai.github.io/slides/webconf-2026-a11y/
+簡報：[簡報連結](https://ok7sai.github.io/slides/webconf-2026-a11y/)
 
-共筆：https://hackmd.io/uLNFpgV5Qoabek_Kiq0dwg
+共筆：[共筆](https://hackmd.io/uLNFpgV5Qoabek_Kiq0dwg)
 
 ## 演算人生的編織：從一張網，到活起來的神經
 
@@ -36,7 +36,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/KSelCITXQqKOHRv03Bnd7g
+共筆：[共筆](https://hackmd.io/KSelCITXQqKOHRv03Bnd7g)
 
 ## 《海歸：我在外面看到的世界與為何歸來? 》
 
@@ -48,7 +48,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/pQD9VfR0TfiCd4-faOS5hQ
+共筆：[共筆](https://hackmd.io/pQD9VfR0TfiCd4-faOS5hQ)
 
 ## 如何成為媽祖婆駕前一年一度的六角戰士?
 
@@ -58,9 +58,9 @@
 - 內容涵蓋架構、成本、使用者回饋，以及產品如何一年一年依現場需求調整。
 - 議程也談到在 AI 時代，一個人如何同時顧到多個產品面向。
 
-簡報：https://drive.google.com/file/d/1PGfTvtj-W2WxyYSixfGTRBQ3BIQkPEfQ/view?usp=sharing
+簡報：[簡報連結](https://drive.google.com/file/d/1PGfTvtj-W2WxyYSixfGTRBQ3BIQkPEfQ/view?usp=sharing)
 
-共筆：https://hackmd.io/O45XsBv1QG2RjLDPxYRhoA
+共筆：[共筆](https://hackmd.io/O45XsBv1QG2RjLDPxYRhoA)
 
 ## 當醫師也能成為工程師？所謂的Vertical AI！
 
@@ -72,7 +72,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/NuTXMq30TuqKhBKiv9pROQ
+共筆：[共筆](https://hackmd.io/NuTXMq30TuqKhBKiv9pROQ)
 
 ## 不懂醫療，也能開發醫療 App?
 
@@ -82,9 +82,9 @@
 - 介紹以標準化醫療資料交換、REST API 與 OAuth 2.0，讓 Web App 取得授權、讀取資料並進入臨床流程。
 - 並分享在既有醫療系統環境中推動開放架構與實際開發時遇到的挑戰。
 
-簡報：https://nicklecheng.turbos.tw/slides/app
+簡報：[簡報連結](https://nicklecheng.turbos.tw/slides/app)
 
-共筆：https://hackmd.io/W5apJ-vTRmuDny2dnx4vLQ
+共筆：[共筆](https://hackmd.io/W5apJ-vTRmuDny2dnx4vLQ)
 
 ## 遊戲產業對於AI的應用實務與趨勢
 
@@ -96,7 +96,7 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/voJz0RneS3CTxuPmU99yfw
+共筆：[共筆](https://hackmd.io/voJz0RneS3CTxuPmU99yfw)
 
 ## 閉幕致詞
 
@@ -108,4 +108,4 @@
 
 簡報：未公開
 
-共筆：https://hackmd.io/PqOlVqf0RFGB_hTltVIi2g
+共筆：[共筆](https://hackmd.io/PqOlVqf0RFGB_hTltVIi2g)
