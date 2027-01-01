@@ -26,7 +26,6 @@ plugins:
   - search:
       lang: zh
       separator: '[\s\u200b\u3000\-、。，．？！；]+'
-      jieba_dict: dicts/dict.txt.big
 
 nav:
   - 首頁: index.md
